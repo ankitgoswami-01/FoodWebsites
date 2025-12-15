@@ -1,0 +1,138 @@
+
+.modal-overlay {
+  width: 90%;
+  min-height: 50%;
+   display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: absolute;
+  top: 0px;
+  
+}
+
+.product-modal {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 8px;
+   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* header */
+.modal-header {
+font-weight: 500px;
+color: #344054;
+ padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eaecf0;
+}
+
+.modal-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #101828;
+}
+
+.close-btn {
+    font-weight: bolder;
+  font-size: 20px;
+  cursor: pointer;
+  color: #344054;
+}
+
+/* form */
+.product-form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 550px;
+  overflow-y: auto;
+   scrollbar-width: none;     
+}
+
+.product-form label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #344054;
+}
+
+.product-form input,
+.product-form select {
+  height: 40px;
+  border-radius: 8px;
+  border: 2px solid #07107466;
+  background-color: #FFFFFF;
+  padding: 0 12px;
+  font-size: 14px;
+  outline: none;
+  color: black;
+}
+
+.product-form input::placeholder {
+  color: #98a2b3;
+}
+
+.upload-box {
+  border: 1px dashed #d0d5dd;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  font-size: 13px;
+  color: #667085;
+}
+
+.upload-box span {
+  display: inline-block;
+  margin-top: 6px;
+  color: #4050ff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* footer */
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.modal-footer button {
+  width: 100px;
+  height: 38px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #000fb4, #4050ff);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+}
+
+.modal-footer button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(64, 80, 255, 0.4);
+}
+
+/* responsive */
+@media (max-width: 480px) {
+  .product-modal {
+    max-width: 100%;
+  }
+}
+
+
+.product-select {
+  color: #98a2b3; /* placeholder color */
+}
+
+/* jab user koi option select kare */
+.product-select:valid {
+  color: #101828; /* normal text color */
+}
+
+

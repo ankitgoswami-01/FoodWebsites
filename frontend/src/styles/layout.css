@@ -1,0 +1,132 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+
+.sidebar {
+  width: 240px;
+  background-color: #1D222B;
+  color: #fff;
+
+}
+
+.sidebar h2 {
+  width: 131px;
+  height: 30px;
+   font-weight: 400px;
+  color: #FFFFFF;
+  font-size: 24px;
+  margin-bottom: 15px;
+  display: flex;
+  gap: 5px;
+  padding-left: 16px;
+  padding-top: 16px;
+}
+
+.search_box {
+  width: 100%;
+  position: relative;
+}
+
+.search_box input {
+  width: 224px;
+  height: 34px;
+  outline: none;
+  background-color: #2F343D;
+  color: #98A2B3;
+  font-size: 14px;
+  font-weight: 500;   /* px hata diya */
+  border-radius: 4px;
+  border: 1px solid #2F343D;
+  margin-top: 15px;
+  margin-left: 8px;
+ padding-left: 40px;   
+}
+
+.search-icon {
+  position: absolute;
+  top: 70%;
+  left: 18px;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  opacity: 0.6;
+}
+
+.underline{
+  border-bottom: 0.5px solid  #6B768380;
+  margin-top: 18px ;
+}
+
+.sidebar nav {
+  width: 224px;
+  height: 110px;
+   display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+  margin-left: 8px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color:  #FFFFFF;
+  font-weight: 600px ;
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 18px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background-color: #1e293b;
+  color: #fff;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.header {
+  height: 60px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;         
+  padding: 10px 12px;
+  color: #98A2B3;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav-icon {
+  width: 18px;
+  height: 18px;
+  opacity: 0.8;
+}
+
